@@ -1,0 +1,11 @@
+cff-version: 1.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "M.L.D.~Santos"
+  given-names: "Margarida"
+  orcid: "https://orcid.org/0009-0007-9418-9682"
+title: "H-E-ImageJ-Macros-Code"
+version: 1.0
+# doi: 
+date-released: 2026-12-15
+url: "https://github.com/MMS5117/H-E-ImageJ-Macros-Code"
