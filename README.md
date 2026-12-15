@@ -1,5 +1,6 @@
 # H&E ImageJ Macros and Code
 ImageJ macros and MATLAB code to process H&amp;E histology images.
+NOTE, the segmentation code using SIOX plugin can be used to segment other types of images as long as there is enough contrast between two regions.
 
 ## H&E ImageJ Macros
 SIOX is an interactive plugin that can be used to separate Epidermis from Dermis or any other two features as long as they are distinct in shade/colour. When you interactively segment using the plugin, you can save a `.siox` file which you can call in the macro to apply the same segmentation to another image.
